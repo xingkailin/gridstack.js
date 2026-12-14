@@ -14,13 +14,13 @@
   "private": true,
   "dependencies": {
     "@angular/animations": "^14",
-    "@angular/common": "^14",
+    "@angular/common": "^20",
     "@angular/compiler": "^14",
     "@angular/core": "^14",
     "@angular/forms": "^14",
     "@angular/platform-browser": "^14",
     "@angular/platform-browser-dynamic": "^14",
-    "@angular/router": "^14",
+    "@angular/router": "^20",
     "rxjs": "~7.5.0",
     "tslib": "^2.3.0",
     "zone.js": "~0.11.4"
